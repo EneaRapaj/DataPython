@@ -1,0 +1,31 @@
+# Virtual Environment
+env/
+venv/
+.venv/
+
+# IDE
+.idea/
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Data Files
+*.csv
+*.parquet
+*.pkl
+*.zip
+*.json
+
+# Database Files
+*.db
+*.pgsql
+
+# Logs
+*.log
+
+# Environment Variables
+.env
